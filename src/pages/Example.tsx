@@ -1,5 +1,11 @@
+import { Button } from '@/components/ui/button';
+
 const Example = () => {
-  return <div>Olá<h2>This is nice</h2></div>;
+  return (
+    <div className="flex min-h-svh flex-col items-center justify-center">
+      <Button>Click me</Button>
+    </div>
+  );
 };
 
 export default Example;

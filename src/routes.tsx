@@ -1,4 +1,4 @@
-import { lazy } from 'react';
+import { lazy, Suspense } from 'react';
 import type { RouteObject } from 'react-router-dom';
 
 const Example = lazy(() => import('./pages/Example'));
@@ -6,7 +6,11 @@ const Example = lazy(() => import('./pages/Example'));
 const routes: RouteObject[] = [
   {
     path: '/',
-    element: <Example />,
+    element: (
+      <Suspense fallback={<div>Loading...</div>}>
+        <Example />
+      </Suspense>
+    ),
   },
 ];
 
