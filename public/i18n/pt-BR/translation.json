@@ -1,0 +1,12 @@
+{
+  "common": {
+    "save": "Salvar",
+    "edit": "Editar",
+    "cancel": "Cancelar",
+    "delete": "Excluir",
+    "confirm": "Confirmar"
+  },
+  "sidebar": {
+    "vehicles": "Veículos"
+  }
+}
